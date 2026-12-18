@@ -1,0 +1,6 @@
+{
+  "name": "SPEECHCRAFT",
+  "description": "Executive project proposal, interactive PDF builder, and AI speechwriting & rhetorical coaching studio for SPEECHCRAFT.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
